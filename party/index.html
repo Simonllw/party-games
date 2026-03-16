@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>聚会小游戏</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>🎮 聚会小游戏大厅</h1>
+
+<div class="menu">
+<button onclick="loadGame('poker')">🃏 抽扑克牌</button>
+<button onclick="loadGame('bomb')">💣 数字炸弹</button>
+<button onclick="loadGame('wheel')">🎡 幸运转盘</button>
+<button onclick="loadGame('mine')">💥 扫雷</button>
+</div>
+
+<div id="game"></div>
+
+<script src="main.js"></script>
+<script src="games/poker.js"></script>
+<script src="games/bomb.js"></script>
+<script src="games/wheel.js"></script>
+<script src="games/minesweeper.js"></script>
+
+</body>
+</html>
